@@ -89,9 +89,7 @@ const MEMORIES = [
     depth: "2m",
     year:  "Chapter One",
     title: "who would've thought?",
-    text:  "we met by chance in a game.
-            "aku kira kamu bakal jadi orang yang cuma lewat sebentar di hidupku."
-     "funny how one random player became my favorite person.",
+    text:  "we met by chance in a game, aku kira kamu bakal jadi orang yang cuma lewat sebentar di hidupku, funny how one random player became my favorite person.",
   },
   {
     depth: "8m",
